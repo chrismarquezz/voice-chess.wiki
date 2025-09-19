@@ -1,0 +1,1 @@
+VoiceChess is an iOS app that lets users play chess using voice commands. The app displays a fully labeled chessboard and uses speech recognition to parse natural commands like “E2 to E4”. It validates each move against the game state, only executing legal moves. Invalid or incomplete commands are rejected.
