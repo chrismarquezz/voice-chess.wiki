@@ -8,6 +8,10 @@ This upcoming week, I am going to get legal moves working and implement turn bas
 
 # 09/19
 
+I went back on trying to create my own chess engine and chessboard and decided to just stick with the library. Right now, I have a menu page with a play button, and when the user presses on the button it takes them to the board. There are four buttons: listen, stop, reset, and flip. Instead of having to say "e2 to e4" now, the user can just say "e4" (which is how it normally is in chess). When moving pawns, only the target square needs to be said. I also implemented recognition for other pieces, such as "Knight f3" and "Bishop c4". There is also now a confirmation before moving where the user must say "yes" after it is prompted. Also, both checks and checkmate are announced when appropriate (but never at the same time, it will only say checkmate).
+
+This upcoming week, I want to set up castling to both the king and the queenside. Right now to castle kingside as white, the user has to say "King g1", which is awkward and also just not how the standard algebraic notation is for castling. I also need to look into implementing draws.
+
 # 09/26
 
 # 10/03
