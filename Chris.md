@@ -18,6 +18,14 @@ jdob: ✅
 
 # 09/26
 
+At this point, I have almost all of the basic chess features implemented. Castling, promotions to a specific piece, and checkmate are all implemented. I have 3/4 possible draw possibilities implemented (draw by agreement isn't included in the 4, since there is no point in such a feature even though it is a real thing). I also have a pop-up message that pops up when the game is over, and also tells the user in what manner the game ended (Checkmate, stalemate, etc).
+
+I need to implement draw by three-fold repetition, so if the same position occurs 3 times in a game, the game will end in a draw. Aside from actual chess gameplay, I want to improve the move confirmation and improve the UX of listening. I'm thinking of either implementing a hold-to-speak feature, or just having it constantly listen for moves instead so that there are less buttons needed to press. I also want to give the user an option to play against a bot instead of another person, so I have to figure out how to implement Stockfish into the application and allow the user to play against varying difficulty levels. Additionally, I want to add a settings feature so the user can have more options to optimize their experience to their liking. Some settings examples I can think of are sound on moves being on or off (if I implement sounds), a dark mode, changing the theme of the board and pieces, having the board flip depending on whose turn it is, allowing it to always listen or having it be a button, and more possibilities as I think of them. 
+
+Also, improving the speech recognition and listening is a thing I am working on throughout the entirety of the project.
+
+By next week, I hope to have the user be able to play against a bot. That is a top priority for me right now. 
+
 # 10/03
 
 # 10/10
