@@ -26,6 +26,9 @@ Also, improving the speech recognition and listening is a thing I am working on 
 
 By next week, I hope to have the user be able to play against a bot. That is a top priority for me right now. 
 
+jdob: ✅ 
+"just having it constantly listen for moves instead so that there are less buttons needed to press" - This would be an interesting exploration, even if the end result is "can't get it to work". Maybe a keyword like the "Hey Siri" or "Alexa" to tell it when you're making a move.
+
 # 10/03
 
 # 10/10
