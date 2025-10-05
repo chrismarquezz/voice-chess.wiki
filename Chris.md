@@ -31,6 +31,10 @@ jdob: ✅
 
 # 10/03
 
+This past week, I changed the flow of the app. Now the old menu screen is a loading screen and once it "loads" it opens to a play tab. I added two play modes, playing vs a bot and playing locally. I integrated Stockfish into the app so now the user can play against a bot. I also added a profile section that I'm thinking about implementing. I also added a setting to change the piece styles. And, I finally implemented a draw by threefold repetition.
+
+I want to focus on improving the listening feature as a top priority now.
+
 # 10/10
 
 # 10/17
