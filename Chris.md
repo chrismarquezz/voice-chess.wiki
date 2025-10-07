@@ -35,6 +35,8 @@ This past week, I changed the flow of the app. Now the old menu screen is a load
 
 I want to focus on improving the listening feature as a top priority now.
 
+jdob: ✅ 
+
 # 10/10
 
 # 10/17
