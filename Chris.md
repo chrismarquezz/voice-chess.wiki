@@ -39,6 +39,8 @@ jdob: ✅
 
 # 10/10
 
+I already know that I won't be getting anything done this week since midterms have been killing me. I didn't think my worst midterm week would come as a senior, but here we are. Over this weekend and in the first few days of break, I plan on working on this a ton so I'm excited for that.
+
 # 10/17
 
 _Fall Break, no status needed_
