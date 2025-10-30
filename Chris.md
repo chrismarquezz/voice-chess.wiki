@@ -51,6 +51,8 @@ _Fall Break, no status needed_
 
 I removed the click to listen feature. Now when a game loads up, it automatically listens from the jump. This helps it be more accessible because the whole point is to be able to play without hands. I'm currently trying to edit the bot to play more to its difficulty, which is a problem right now. It's either way too easy, or plays perfectly.
 
+jdob: ✅ 
+
 # 10/31
 
 # 11/07
