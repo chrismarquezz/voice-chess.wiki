@@ -55,6 +55,8 @@ jdob: ✅
 
 # 10/31
 
+I didn't get as much done this week as I would have liked, but I tried to optimize the listening and make the experience as smooth as possible. That is the main focus for me right now, since I have the chess rules and other stuff in place. I also am still adjusting the difficulties of the bots.
+
 # 11/07
 
 # 11/14
